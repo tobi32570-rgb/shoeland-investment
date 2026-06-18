@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shoeland | Referral</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="referral">
+    <main class="page-shell">
+      <section class="page-header">
+        <div>
+          <h1 class="page-title">Referral program</h1>
+          <p class="page-copy">Share your code and earn bonuses for every friend who joins and invests.</p>
+        </div>
+      </section>
+
+      <section class="referral-box glow-card">
+        <div class="section-heading">
+          <h2>Your invite code</h2>
+          <span class="code-chip" id="inviteCode">INV0000</span>
+        </div>
+        <p class="form-note">Share this link with your network:</p>
+        <div class="code-chip" id="inviteLink">https://example.com/register.html?invite=INV0000</div>
+      </section>
+
+      <section class="stats-grid">
+        <article class="stat-card">
+          <p class="stat-value" id="referralCount">0</p>
+          <p class="stat-label">Referrals</p>
+        </article>
+        <article class="stat-card">
+          <p class="stat-value" id="rewardValue">₦0.00</p>
+          <p class="stat-label">Earned rewards</p>
+        </article>
+      </section>
+
+      <section class="panel glow-card">
+        <div class="section-heading">
+          <h2>Team referrals</h2>
+          <a href="profile.html">Manage profile</a>
+        </div>
+        <div class="table-wrap">
+          <table class="transaction-table">
+            <thead>
+              <tr><th>Name</th><th>Phone</th><th>Joined</th></tr>
+            </thead>
+            <tbody id="teamList"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav">
+      <a href="dashboard.html" class="nav-item" data-page="dashboard"><span class="nav-icon">🏠</span><small>Home</small></a>
+      <a href="plans.html" class="nav-item" data-page="plans"><span class="nav-icon">📈</span><small>Plans</small></a>
+      <a href="deposit.html" class="nav-item" data-page="deposit"><span class="nav-icon">➕</span><small>Deposit</small></a>
+      <a href="transactions.html" class="nav-item" data-page="transactions"><span class="nav-icon">🧾</span><small>History</small></a>
+      <a href="settings.html" class="nav-item" data-page="settings"><span class="nav-icon">⚙️</span><small>More</small></a>
+    </nav>
+
+    <div class="toast-container"></div>
+    <script src="app.js"></script>
+  </body>
+</html>

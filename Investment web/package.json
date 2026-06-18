@@ -1,0 +1,18 @@
+﻿{
+  "name": "shoeland-investment-app",
+  "version": "1.0.0",
+  "description": "Shoeland NGN-only investment app with Paystack bank transfer support",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.0",
+    "body-parser": "^1.20.2",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-session": "^1.17.3",
+    "sqlite3": "^5.1.6",
+    "undici": "^5.5.0"
+  }
+}

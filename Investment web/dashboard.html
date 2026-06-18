@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shoeland | Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="dashboard">
+    <main class="page-shell">
+      <section class="page-header">
+        <div>
+          <h1 class="page-title">Your investment cockpit</h1>
+          <p class="page-copy">Track portfolio performance, active plans, and referral earnings in one polished dashboard.</p>
+        </div>
+        <button id="logoutAction" class="btn">Sign out</button>
+      </section>
+
+      <section class="hero-panel glow-card">
+        <div class="hero-pill">
+          <strong id="dashboardName">Investor</strong>
+          <span>Welcome back</span>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-pill">
+            <strong id="walletAmount">?0.00</strong>
+            <span>Wallet balance</span>
+          </div>
+          <div class="hero-pill">
+            <strong id="earningsAmount">?0.00</strong>
+            <span>Daily earnings</span>
+          </div>
+          <div class="hero-pill">
+            <strong id="activePlans">0</strong>
+            <span>Active plans</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="action-grid">
+        <article class="action-card glow-card">
+          <h3>Quick deposit</h3>
+          <p class="form-note">Start a new investment plan with a few clicks.</p>
+          <a class="btn" href="deposit.html">Deposit</a>
+        </article>
+        <article class="action-card glow-card">
+          <h3>Request payout</h3>
+          <p class="form-note">Withdraw available balance to your linked bank.</p>
+          <a class="btn" href="withdraw.html">Withdraw</a>
+        </article>
+        <article class="action-card glow-card">
+          <h3>Referral rewards</h3>
+          <p class="form-note">Invite friends and earn bonus payouts.</p>
+          <a class="btn" href="referral.html">Refer</a>
+        </article>
+      </section>
+
+      <section class="stats-grid">
+        <article class="stat-card">
+          <p class="stat-value" id="referralBonus">?0.00</p>
+          <p class="stat-label">Referral bonus earned</p>
+        </article>
+        <article class="stat-card">
+          <p class="stat-value" id="pendingStatus">0</p>
+          <p class="stat-label">Pending approvals</p>
+        </article>
+        <article class="stat-card">
+          <p class="stat-value" id="depositTotal">?0.00</p>
+          <p class="stat-label">Total invested</p>
+        </article>
+      </section>
+
+      <section class="section-heading">
+        <h2>Popular investment plans</h2>
+        <a href="plans.html">View all plans</a>
+      </section>
+      <section id="dashboardPlans" class="plan-grid"></section>
+    </main>
+
+    <nav class="bottom-nav">
+      <a href="dashboard.html" class="nav-item" data-page="dashboard"><span class="nav-icon">??</span><small>Home</small></a>
+      <a href="plans.html" class="nav-item" data-page="plans"><span class="nav-icon">??</span><small>Plans</small></a>
+      <a href="deposit.html" class="nav-item" data-page="deposit"><span class="nav-icon">?</span><small>Deposit</small></a>
+      <a href="transactions.html" class="nav-item" data-page="transactions"><span class="nav-icon">??</span><small>History</small></a>
+      <a href="settings.html" class="nav-item" data-page="settings"><span class="nav-icon">??</span><small>More</small></a>
+    </nav>
+    <div class="toast-container"></div>
+    <script src="app.js"></script>
+  </body>
+</html>

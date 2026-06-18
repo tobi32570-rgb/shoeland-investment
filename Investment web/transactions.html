@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shoeland | Transactions</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="transactions">
+    <main class="page-shell">
+      <section class="page-header">
+        <div>
+          <h1 class="page-title">Transaction history</h1>
+          <p class="page-copy">Review all deposits and withdrawals with up-to-date status badges.</p>
+        </div>
+      </section>
+
+      <section class="panel glow-card">
+        <div class="section-heading">
+          <h2>Deposits</h2>
+        </div>
+        <div class="table-wrap">
+          <table class="transaction-table">
+            <thead>
+              <tr><th>Plan</th><th>Amount</th><th>Daily earn</th><th>Status</th><th>Date</th></tr>
+            </thead>
+            <tbody id="depositsBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel glow-card">
+        <div class="section-heading">
+          <h2>Withdrawals</h2>
+        </div>
+        <div class="table-wrap">
+          <table class="transaction-table">
+            <thead>
+              <tr><th>Amount</th><th>Fee</th><th>Net</th><th>Status</th><th>Date</th></tr>
+            </thead>
+            <tbody id="withdrawalsBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <p id="noTransactions" class="form-note">No transaction history available yet.</p>
+    </main>
+
+    <nav class="bottom-nav">
+      <a href="dashboard.html" class="nav-item" data-page="dashboard"><span class="nav-icon">🏠</span><small>Home</small></a>
+      <a href="plans.html" class="nav-item" data-page="plans"><span class="nav-icon">📈</span><small>Plans</small></a>
+      <a href="deposit.html" class="nav-item" data-page="deposit"><span class="nav-icon">➕</span><small>Deposit</small></a>
+      <a href="transactions.html" class="nav-item" data-page="transactions"><span class="nav-icon">🧾</span><small>History</small></a>
+      <a href="settings.html" class="nav-item" data-page="settings"><span class="nav-icon">⚙️</span><small>More</small></a>
+    </nav>
+
+    <div class="toast-container"></div>
+    <script src="app.js"></script>
+  </body>
+</html>

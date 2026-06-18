@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shoeland | Deposit</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="deposit">
+    <main class="page-shell">
+      <section class="page-header">
+        <div>
+          <h1 class="page-title">New deposit</h1>
+          <p class="page-copy">Submit a deposit request, then wait for approval to begin earning daily returns.</p>
+        </div>
+      </section>
+
+      <section class="panel glow-card">
+        <div class="card-header">
+          <div>
+            <p class="card-title">Invest safely</p>
+            <p class="card-subtitle">Choose one of the premium plans below.</p>
+          </div>
+          <span class="svg-badge">Trusted</span>
+        </div>
+
+        <form id="depositForm" class="form-grid">
+          <div class="field input-glow">
+            <label for="depositPlan">Select plan</label>
+            <select id="depositPlan" name="depositPlan" required></select>
+          </div>
+          <div class="field">
+            <label>Plan amount</label>
+            <div class="code-chip" id="depositAmount">₦0.00</div>
+          </div>
+          <div class="field">
+            <label>Daily earnings</label>
+            <div class="code-chip" id="depositEarnings">₦0.00 / day</div>
+          </div>
+          <div class="field input-glow">
+            <label for="reference">Transaction reference</label>
+            <input id="reference" name="reference" type="text" placeholder="TRF-2024-0001" required />
+          </div>
+          <button class="btn" type="submit">Submit deposit</button>
+          <p id="depositMessage" class="form-note"></p>
+        </form>
+      </section>
+    </main>
+
+    <nav class="bottom-nav">
+      <a href="dashboard.html" class="nav-item" data-page="dashboard"><span class="nav-icon">🏠</span><small>Home</small></a>
+      <a href="plans.html" class="nav-item" data-page="plans"><span class="nav-icon">📈</span><small>Plans</small></a>
+      <a href="deposit.html" class="nav-item" data-page="deposit"><span class="nav-icon">➕</span><small>Deposit</small></a>
+      <a href="transactions.html" class="nav-item" data-page="transactions"><span class="nav-icon">🧾</span><small>History</small></a>
+      <a href="settings.html" class="nav-item" data-page="settings"><span class="nav-icon">⚙️</span><small>More</small></a>
+    </nav>
+
+    <div class="toast-container"></div>
+    <script src="app.js"></script>
+  </body>
+</html>

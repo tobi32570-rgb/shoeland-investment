@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shoeland | Settings</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="settings">
+    <main class="page-shell">
+      <section class="page-header">
+        <div>
+          <h1 class="page-title">Settings</h1>
+          <p class="page-copy">Manage account preferences, security, and app behavior from here.</p>
+        </div>
+      </section>
+
+      <section class="panel glow-card settings-panel">
+        <div class="section-heading">
+          <h2>Security</h2>
+        </div>
+        <p class="form-note">For this demo, password changes are not available in the local prototype. Use the sign-out button to protect your session.</p>
+      </section>
+
+      <section class="panel glow-card settings-panel">
+        <div class="section-heading">
+          <h2>Account</h2>
+          <a href="profile.html">Edit profile</a>
+        </div>
+        <p class="form-note">Update your name, bank details, and referral code in the profile section.</p>
+      </section>
+
+      <section class="panel glow-card settings-panel">
+        <button id="signOutBtn" class="btn">Sign out of Shoeland</button>
+      </section>
+    </main>
+
+    <nav class="bottom-nav">
+      <a href="dashboard.html" class="nav-item" data-page="dashboard"><span class="nav-icon">🏠</span><small>Home</small></a>
+      <a href="plans.html" class="nav-item" data-page="plans"><span class="nav-icon">📈</span><small>Plans</small></a>
+      <a href="deposit.html" class="nav-item" data-page="deposit"><span class="nav-icon">➕</span><small>Deposit</small></a>
+      <a href="transactions.html" class="nav-item" data-page="transactions"><span class="nav-icon">🧾</span><small>History</small></a>
+      <a href="settings.html" class="nav-item" data-page="settings"><span class="nav-icon">⚙️</span><small>More</small></a>
+    </nav>
+
+    <div class="toast-container"></div>
+    <script src="app.js"></script>
+  </body>
+</html>

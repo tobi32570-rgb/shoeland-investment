@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shoeland Register</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page-card">
+    <h1>Create Shoeland Account</h1>
+    <form id="registerForm">
+      <label>Full Name</label>
+      <input type="text" name="name" required placeholder="John Doe" />
+      <label>Phone</label>
+      <input type="text" name="phone" required inputmode="tel" placeholder="08101234567" />
+      <label>Password</label>
+      <input type="password" name="password" required minlength="8" placeholder="Strong password" />
+      <button type="submit">Register</button>
+      <p class="message">Already have an account? <a href="login.html">Log In</a></p>
+      <p id="error" class="error"></p>
+    </form>
+  </main>
+  <script>
+    const form = document.getElementById('registerForm');
+    const errorEl = document.getElementById('error');
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      errorEl.textContent = '';
+      const formData = new FormData(form);
+      const data = {
+        name: formData.get('name').trim(),
+        phone: formData.get('phone').trim(),
+        password: formData.get('password').trim()
+      };
+
+      const response = await fetch('/api/register', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data)
+      });
+      const result = await response.json();
+      if (!response.ok) {
+        errorEl.textContent = result.error || 'Registration failed';
+        return;
+      }
+      window.location.href = '/dashboard.html';
+    });
+  </script>
+</body>
+</html>

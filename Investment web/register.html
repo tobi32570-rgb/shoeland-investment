@@ -1,0 +1,44 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shoeland | Register</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="register">
+    <main class="page-shell">
+      <section class="panel glow-card" style="max-width: 540px; margin: 0 auto;">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Create your Shoeland account</h1>
+            <p class="page-copy">Register in seconds and start tracking investments across plans, referrals, and payouts.</p>
+          </div>
+        </div>
+        <form id="registerForm" class="form-grid">
+          <div class="field input-glow">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" placeholder="Adaobi Chukwu" required autocomplete="name" />
+          </div>
+          <div class="field input-glow">
+            <label for="phone">Phone number</label>
+            <input id="phone" name="phone" type="tel" placeholder="08101234567" required autocomplete="tel" />
+          </div>
+          <div class="field input-glow">
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" placeholder="Create a strong password" required minlength="8" autocomplete="new-password" />
+          </div>
+          <div class="field input-glow">
+            <label for="invite">Referral code (optional)</label>
+            <input id="invite" name="invite" type="text" placeholder="INV1234" autocomplete="off" />
+          </div>
+          <button class="btn" type="submit">Create account</button>
+          <p class="form-note">Already onboard? <a href="login.html">Log in</a> instead.</p>
+          <p id="registerError" class="form-note" style="color: #fb7185;"></p>
+        </form>
+      </section>
+    </main>
+    <div class="toast-container"></div>
+    <script src="app.js"></script>
+  </body>
+</html>

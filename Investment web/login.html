@@ -1,0 +1,36 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shoeland | Login</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="login">
+    <main class="page-shell">
+      <section class="panel glow-card" style="max-width: 520px; margin: 0 auto;">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Welcome back</h1>
+            <p class="page-copy">Log in to manage investments, track earnings, and send referrals.</p>
+          </div>
+        </div>
+        <form id="loginForm" class="form-grid">
+          <div class="field input-glow">
+            <label for="phone">Phone number</label>
+            <input id="phone" name="phone" type="tel" placeholder="08101234567" required autocomplete="tel" />
+          </div>
+          <div class="field input-glow">
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" placeholder="••••••••" required autocomplete="current-password" />
+          </div>
+          <button class="btn" type="submit">Continue</button>
+          <p class="form-note">Don’t have an account? <a href="register.html">Create one now</a></p>
+          <p id="loginError" class="form-note" style="color: #fb7185;"></p>
+        </form>
+      </section>
+    </main>
+    <div class="toast-container"></div>
+    <script src="app.js"></script>
+  </body>
+</html>

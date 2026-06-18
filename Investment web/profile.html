@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shoeland | Profile</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="profile">
+    <main class="page-shell">
+      <section class="page-header">
+        <div>
+          <h1 class="page-title">Profile settings</h1>
+          <p class="page-copy">Update account info, referral code, and bank details from one secure screen.</p>
+        </div>
+      </section>
+
+      <section class="panel glow-card">
+        <div class="section-heading">
+          <h2>Account information</h2>
+          <span class="code-chip" id="profileCode">INV0000</span>
+        </div>
+        <form id="profileForm" class="form-grid">
+          <div class="field input-glow">
+            <label for="profileName">Full name</label>
+            <input id="profileName" name="profileName" type="text" required />
+          </div>
+          <div class="field input-glow">
+            <label for="profilePhone">Phone number</label>
+            <input id="profilePhone" name="profilePhone" type="tel" disabled />
+          </div>
+          <div class="field input-glow">
+            <label for="profileBankName">Bank name</label>
+            <input id="profileBankName" name="profileBankName" type="text" />
+          </div>
+          <div class="field-row">
+            <div class="field input-glow">
+              <label for="profileBankAccount">Account number</label>
+              <input id="profileBankAccount" name="profileBankAccount" type="text" />
+            </div>
+            <div class="field input-glow">
+              <label for="profileBankHolder">Account name</label>
+              <input id="profileBankHolder" name="profileBankHolder" type="text" />
+            </div>
+          </div>
+          <button class="btn" type="submit">Save changes</button>
+          <p id="profileMessage" class="form-note"></p>
+        </form>
+      </section>
+    </main>
+
+    <nav class="bottom-nav">
+      <a href="dashboard.html" class="nav-item" data-page="dashboard"><span class="nav-icon">🏠</span><small>Home</small></a>
+      <a href="plans.html" class="nav-item" data-page="plans"><span class="nav-icon">📈</span><small>Plans</small></a>
+      <a href="deposit.html" class="nav-item" data-page="deposit"><span class="nav-icon">➕</span><small>Deposit</small></a>
+      <a href="transactions.html" class="nav-item" data-page="transactions"><span class="nav-icon">🧾</span><small>History</small></a>
+      <a href="settings.html" class="nav-item" data-page="settings"><span class="nav-icon">⚙️</span><small>More</small></a>
+    </nav>
+
+    <div class="toast-container"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
